@@ -1,6 +1,5 @@
 # NAME: appleAI
 
-
 DOMAIN-SUFFIX, gateway.icloud.com
 DOMAIN-SUFFIX, apple-relay.apple.com
 DOMAIN-SUFFIX, apple-relay.fastly-edge.com
@@ -12,3 +11,9 @@ DOMAIN-SUFFIX, smoot.apple.com
 DOMAIN-SUFFIX, apple-relay.akamaized.net
 DOMAIN-SUFFIX, apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX, aapps.mzstatic.com
+DOMAIN,mask-api.icloud.com,JP
+DOMAIN,ipcdn.apple.com,JP
+# 开机后的定位与地区配置
+DOMAIN,configuration.ls.apple.com,JP
+DOMAIN,gspe35-ssl.ls.apple.com,JP
+DOMAIN,gs-loc-cn.apple.com,JP
