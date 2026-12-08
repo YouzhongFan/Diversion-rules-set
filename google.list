@@ -1,0 +1,120 @@
+# NAME: Google
+
+# Gemini 网页、移动端及 Workspace 集成
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+
+# Gemini API、AI Studio、DeepMind 和 Gemma
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN,ai.google.dev
+DOMAIN,gemini-api-docs-mcp.dev
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,gemma.ai
+
+# Antigravity、Gemini Code Assist 和 Android Studio Gemini
+# Google 登录、OAuth 换取令牌和安装包下载由下方 google.com、googleapis.com 覆盖。
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+
+# NotebookLM、Jules 和 Google Labs
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
+DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.withgoogle.com
+
+# Google 基础服务：搜索、账号和 OAuth、Workspace、地图、相册、Play、Google Cloud API
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,googlegroups.com
+DOMAIN-SUFFIX,googlemaps.com
+DOMAIN-SUFFIX,googlephotos.com
+DOMAIN-SUFFIX,turns.goog
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,pki.goog
+DOMAIN,accounts.youtube.com
+DOMAIN,s.ytimg.com
+
+# Android、Google Play 和 Chrome 的安装、更新与推送
+# Android FCM 的 mtalk.google.com 等连接由 google.com 覆盖。
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+
+# Google 官方站点与快捷链接
+DOMAIN-SUFFIX,about.google
+DOMAIN-SUFFIX,blog.google
+DOMAIN-SUFFIX,safety.google
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,g.page
+DOMAIN,docs.new
+DOMAIN,sheets.new
+DOMAIN,slides.new
+DOMAIN,forms.new
+DOMAIN,meet.new
+
+# 常见地区入口与旧链接。Google 搜索已逐步将地区域名重定向至 google.com。
+DOMAIN-SUFFIX,google.ca
+DOMAIN-SUFFIX,google.co.in
+DOMAIN-SUFFIX,google.co.jp
+DOMAIN-SUFFIX,google.co.kr
+DOMAIN-SUFFIX,google.co.nz
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.com.au
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,google.com.my
+DOMAIN-SUFFIX,google.com.sg
+DOMAIN-SUFFIX,google.com.tw
+DOMAIN-SUFFIX,google.de
+DOMAIN-SUFFIX,google.fr
+
+# 如果使用独立的 YouTube、广告拦截或直连例外规则，将它们放在本规则集之前。
